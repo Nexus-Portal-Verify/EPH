@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Exclusive Offers & Rewards Hub</title>
+    <!-- Tailwind CSS V4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            /* Colorful Fluid Background Gradient */
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%), 
+                        radial-gradient(circle at 10% 20%, rgba(243, 212, 255, 0.6) 0%, transparent 40%),
+                        radial-gradient(circle at 90% 80%, rgba(212, 233, 255, 0.6) 0%, transparent 40%);
+            background-attachment: fixed;
+            color: #1e293b;
+        }
+
+        /* High-Quality Apple Glassmorphism */
+        .glass-container {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            box-shadow: 0 25px 50px -12px rgba(100, 116, 139, 0.15);
+        }
+
+        .offer-card {
+            background: rgba(255, 255, 255, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 10px 25px -5px rgba(148, 163, 184, 0.1);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .offer-card:hover {
+            transform: translateY(-6px);
+            background: #ffffff;
+            border-color: rgba(99, 102, 241, 0.3);
+            box-shadow: 0 20px 35px -10px rgba(99, 102, 241, 0.2);
+        }
+
+        /* Colorful Gradient Borders & Text */
+        .text-gradient-primary {
+            background: linear-gradient(135deg, #4f46e5 0%, #9333ea 50%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Stepper Node Styling */
+        .step-node {
+            background: #ffffff;
+            border: 2px solid #cbd5e1;
+            color: #64748b;
+            transition: all 0.5s ease;
+        }
+        
+        .step-node.active {
+            border-color: #4f46e5;
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: #ffffff;
+            box-shadow: 0 0 15px rgba(79, 70, 229, 0.4);
+        }
+
+        .step-node.success {
+            border-color: #10b981;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            color: #ffffff;
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between p-4 md:p-8 antialiased">
+
+    <!-- TOP HEADER -->
+    <header class="w-full max-w-5xl mx-auto text-center py-4">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-600 text-xs font-bold uppercase tracking-wider mb-3">
+            <i class="fas fa-shield-check text-xs"></i> Verified Secure Endpoint Gateway
+        </div>
+        <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-gradient-primary">
+            Exclusive Portal Hub
+        </h1>
+        <p class="text-slate-600 text-xs md:text-sm max-w-xl mx-auto mt-2 font-medium">
+            Select an active node from our verified partner network below. Please follow external redirection protocols.
+        </p>
+    </header>
+
+    <!-- MAIN INTERACTIVE CONTAINER -->
+    <main class="w-full max-w-4xl mx-auto my-auto py-4">
+        
+        <!-- WARM-UP STEPPER (Colorful Engagement Builder) -->
+        <div class="w-full max-w-md mx-auto mb-8 bg-white/70 backdrop-blur-md rounded-2xl p-4 border border-white shadow-sm">
+            <div class="flex items-center justify-between relative">
+                <div class="absolute left-0 right-0 top-1/2 h-0.5 bg-slate-200 -translate-y-1/2 z-0"></div>
+                
+                <div class="z-10 flex flex-col items-center gap-1.5">
+                    <div class="step-node active w-9 h-9 rounded-full flex items-center justify-center font-bold text-sm">1</div>
+                    <span class="text-[10px] text-indigo-600 font-extrabold uppercase tracking-wider">Secure Connection</span>
+                </div>
+                <div class="z-10 flex flex-col items-center gap-1.5">
+                    <div id="step2" class="step-node w-9 h-9 rounded-full flex items-center justify-center font-bold text-sm">2</div>
+                    <span id="step2-text" class="text-[10px] text-slate-400 font-extrabold uppercase tracking-wider transition-colors">Node Dispatch</span>
+                </div>
+                <div class="z-10 flex flex-col items-center gap-1.5">
+                    <div id="step3" class="step-node w-9 h-9 rounded-full flex items-center justify-center font-bold text-sm">3</div>
+                    <span id="step3-text" class="text-[10px] text-slate-400 font-extrabold uppercase tracking-wider transition-colors">Final Redirection</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCT GRID CONSOLE -->
+        <div class="glass-container rounded-3xl p-6 md:p-8">
+            
+            <!-- SEGMENT TITLE -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-slate-200 pb-5 mb-6 gap-3">
+                <div>
+                    <h3 class="text-lg font-bold text-slate-800 flex items-center gap-2">
+                        <i class="fas fa-network-wired text-indigo-600 text-sm"></i> Available Live Networks
+                    </h3>
+                    <p class="text-xs text-slate-500 mt-0.5">Non-incentive redirection endpoints. Select a preferred channel.</p>
+                </div>
+                <div class="text-right text-xs font-bold text-indigo-600 bg-indigo-50 px-3 py-1.5 rounded-full border border-indigo-100 uppercase tracking-wide">
+                    🟢 07 Nodes Active
+                </div>
+            </div>
+
+            <!-- OFFERS GRID MATRIX -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                <!-- OFFER 1: Walmart -->
+                <div class="offer-card rounded-2xl p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-blue-50 text-blue-600 text-[10px] font-bold px-2.5 py-1 rounded-full border border-blue-100 uppercase tracking-wide">US Content</span>
+                            <div class="w-8 h-8 rounded-full bg-blue-50 flex items-center justify-center text-blue-500 text-xs"><i class="fas fa-shopping-bag"></i></div>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-800 tracking-tight">Walmart $750 Rewards</h4>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">National promotional rewards allocation pool for shopping credits.</p>
+                    </div>
+                    <a href="https://clicknlook.site/a/2pG4T8x7yc9L54" target="_blank" onclick="triggerWarmup()" class="w-full mt-5 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-xs font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer">
+                        Access Rewards <i class="fas fa-chevron-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- OFFER 2: Red Bull -->
+                <div class="offer-card rounded-2xl p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-red-50 text-red-600 text-[10px] font-bold px-2.5 py-1 rounded-full border border-red-100 uppercase tracking-wide">US Content</span>
+                            <div class="w-8 h-8 rounded-full bg-red-50 flex items-center justify-center text-red-500 text-xs"><i class="fas fa-bolt"></i></div>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-800 tracking-tight">Red Bull Sampling Promo</h4>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Brand marketing portal providing regional access for test experiences.</p>
+                    </div>
+                    <a href="https://clicknlook.site/a/GkwnhLQOGukWGW" target="_blank" onclick="triggerWarmup()" class="w-full mt-5 bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-500 hover:to-orange-500 text-white text-xs font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer">
+                        Access Promo <i class="fas fa-chevron-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- OFFER 3: Sweepstakes Smartlink -->
+                <div class="offer-card rounded-2xl p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-emerald-50 text-emerald-600 text-[10px] font-bold px-2.5 py-1 rounded-full border border-emerald-100 uppercase tracking-wide">Global Node</span>
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-500 text-xs"><i class="fas fa-trophy"></i></div>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-800 tracking-tight">Premium Sweepstakes</h4>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Dynamic optimization gateway routing to active high-tier sweepstake events.</p>
+                    </div>
+                    <a href="https://safeoffers.pro/a/3qYRSRnONCQpJp" target="_blank" onclick="triggerWarmup()" class="w-full mt-5 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white text-xs font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer">
+                        Launch Node <i class="fas fa-chevron-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- OFFER 4: RealSexClub -->
+                <div class="offer-card rounded-2xl p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-purple-50 text-purple-600 text-[10px] font-bold px-2.5 py-1 rounded-full border border-purple-100 uppercase tracking-wide">CA Only (18+)</span>
+                            <div class="w-8 h-8 rounded-full bg-purple-50 flex items-center justify-center text-purple-500 text-xs"><i class="fas fa-heart"></i></div>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-800 tracking-tight">RealSexClub 45+ Network</h4>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Verified social dating interaction matrix for regional mature users.</p>
+                    </div>
+                    <a href="https://trustedoffers.pro/a/YJVpTAPYpCM6A6" target="_blank" onclick="triggerWarmup()" class="w-full mt-5 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white text-xs font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer">
+                        Connect Link <i class="fas fa-chevron-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- OFFER 5: Stripchat -->
+                <div class="offer-card rounded-2xl p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-pink-50 text-pink-600 text-[10px] font-bold px-2.5 py-1 rounded-full border border-pink-100 uppercase tracking-wide">Global (18+)</span>
+                            <div class="w-8 h-8 rounded-full bg-pink-50 flex items-center justify-center text-pink-500 text-xs"><i class="fas fa-video"></i></div>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-800 tracking-tight">Stripchat Cam Portal</h4>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Direct verified pipeline link connecting to modern live webcam networks.</p>
+                    </div>
+                    <a href="https://clicknlook.site/a/9z36IYl8VcEAoj" target="_blank" onclick="triggerWarmup()" class="w-full mt-5 bg-gradient-to-r from-pink-600 to-rose-600 hover:from-pink-500 hover:to-rose-500 text-white text-xs font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer">
+                        Connect Link <i class="fas fa-chevron-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- OFFER 6: FuckFinder -->
+                <div class="offer-card rounded-2xl p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-fuchsia-50 text-fuchsia-600 text-[10px] font-bold px-2.5 py-1 rounded-full border border-fuchsia-100 uppercase tracking-wide">Adult Only</span>
+                            <div class="w-8 h-8 rounded-full bg-fuchsia-50 flex items-center justify-center text-fuchsia-500 text-xs"><i class="fas fa-user-secret"></i></div>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-800 tracking-tight">FuckFinder Secure Node</h4>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Encrypted gateway link for localized adult matchmaking databases.</p>
+                    </div>
+                    <a href="https://trustedoffers.pro/a/LpA6TQQ2XHjoDX" target="_blank" onclick="triggerWarmup()" class="w-full mt-5 bg-gradient-to-r from-fuchsia-600 to-pink-600 hover:from-fuchsia-500 hover:to-pink-500 text-white text-xs font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer">
+                        Connect Link <i class="fas fa-chevron-right text-[10px]"></i>
+                    </a>
+                </div>
+
+                <!-- OFFER 7: Dreamflirty -->
+                <div class="offer-card rounded-2xl p-5 flex flex-col justify-between sm:col-span-2 lg:col-span-1 mx-auto w-full">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="bg-violet-50 text-violet-600 text-[10px] font-bold px-2.5 py-1 rounded-full border border-violet-100 uppercase tracking-wide">Social Node</span>
+                            <div class="w-8 h-8 rounded-full bg-violet-50 flex items-center justify-center text-violet-500 text-xs"><i class="fas fa-comments"></i></div>
+                        </div>
+                        <h4 class="text-sm font-bold text-slate-800 tracking-tight">Dreamflirty Platform</h4>
+                        <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">External pipeline redirection for secure international live chat spaces.</p>
+                    </div>
+                    <a href="https://clicknlook.site/a/ZKZOfP5KHjOzB" target="_blank" onclick="triggerWarmup()" class="w-full mt-5 bg-gradient-to-r from-violet-600 to-purple-600 hover:from-violet-500 hover:to-purple-500 text-white text-xs font-bold py-3 px-4 rounded-xl flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer">
+                        Connect Link <i class="fas fa-chevron-right text-[10px]"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="w-full text-center py-4 border-t border-slate-200/60 font-semibold text-[10px] text-slate-400 tracking-wider uppercase">
+        Secure Encryption Active &bull; Distributed via High-Tier Cloud Infrastructure
+    </footer>
+
+    <!-- INTERACTIVE SCRIPT FOR USER WARM-UP EXPERIENCE -->
+    <script>
+        function triggerWarmup() {
+            const s2 = document.getElementById('step2');
+            const s2t = document.getElementById('step2-text');
+            const s3 = document.getElementById('step3');
+            const s3t = document.getElementById('step3-text');
+
+            // Phase 1: Interactive Dispatching Glow Effect
+            setTimeout(() => {
+                s2.classList.add('active');
+                s2t.classList.remove('text-slate-400');
+                s2t.classList.add('text-indigo-600');
+            }, 300);
+
+            // Phase 2: Completion Green Verification Glow Effect
+            setTimeout(() => {
+                s3.classList.add('success');
+                s3t.classList.remove('text-slate-400');
+                s3t.classList.add('text-emerald-600');
+            }, 1200);
+        }
+    </script>
+</body>
+</html>
